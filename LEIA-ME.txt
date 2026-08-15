@@ -1,0 +1,74 @@
+HELOISA LEITE STUDIO — página da bio
+====================================
+
+COMO ADICIONAR UMA FOTO NOVA
+----------------------------
+1. Entre na pasta "fotos".
+2. Veja qual é o último número que já existe (hoje vai até 4).
+3. Salve a foto nova com o próximo número: 5.jpg
+   Depois 6.jpg, 7.jpg, e assim por diante.
+
+Pronto. Não precisa mexer em mais nada — o site acha a foto
+sozinho e já cria a bolinha dela no carrossel.
+
+Funciona com .jpg, .jpeg, .png e .webp.
+
+
+COMO MUDAR A ORDEM DAS FOTOS
+----------------------------
+A ordem é a ordem dos números. A 1.jpg é a primeira que aparece.
+Para colocar um trabalho novo na frente, é só renomear os arquivos.
+
+
+COMO APAGAR UMA FOTO
+--------------------
+Apague o arquivo da pasta e renumere as seguintes para não ficar
+buraco. O site aguenta um buraco de até 2 números, mas se faltarem
+3 seguidos ele para de procurar dali em diante.
+
+
+TAMANHO DAS FOTOS
+-----------------
+Pode subir direto do celular que funciona. Mas foto de celular é
+pesada (uns 4 MB) e deixa a página lenta no 4G. Se puder, reduza
+para mais ou menos 1080 pixels antes de subir — as 4 que já estão
+aí foram reduzidas assim e ficaram com menos de 100 KB cada.
+
+As fotos aparecem sempre em formato quadrado, cortadas pelo centro.
+Então centralize as unhas na hora de fotografar.
+
+
+MUDAR TELEFONE, INSTAGRAM OU TEXTOS
+-----------------------------------
+Abra o index.html num editor de texto e procure por:
+
+  98150-3981          -> o número que aparece escrito no botão
+  5583981503981       -> o número que abre o WhatsApp (55 + DDD + número)
+  studioheloisaleite  -> o usuário do Instagram
+  Santa Cruz          -> a cidade
+
+Atenção: o telefone aparece em DOIS lugares (o escrito e o do link).
+Troque nos dois.
+
+
+TROCAR A LOGO
+-------------
+Substitua o arquivo logo.png. Use PNG com fundo transparente,
+senão vai aparecer um quadrado branco atrás dela.
+
+
+O QUE É CADA ARQUIVO
+--------------------
+index.html   a página em si
+logo.png     a logo, com fundo transparente
+fotos/       os trabalhos do estúdio
+fontes/      as fontes usadas (não precisa mexer)
+
+
+PARA PUBLICAR NO GITHUB PAGES
+-----------------------------
+Suba o conteúdo desta pasta na raiz do repositório, mantendo as
+subpastas "fotos" e "fontes" do jeito que estão.
+
+Importante: o nome do arquivo principal precisa continuar
+index.html para o endereço abrir direto.
